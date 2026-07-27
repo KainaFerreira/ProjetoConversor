@@ -1,19 +1,19 @@
-const convertButton = document.querySelector(".convert-button")
+const convertButton = document.querySelector('.convert-button')
 const currencySelect = document.querySelector(".currency-select")
 
 function convertCurrency(){
     const inputCurrencyValue = document.querySelector(".input-currency").value
-    const currencyValuetoConvert = document.querySelector(".currency-value-to-convert")
-    const currencyValueConverted = document.querySelector(".currency-value")
-
+    const currencyValueToConvert = document.querySelector(".currency-value-to-convert") // valor em REAL
+    const currencyValueConverted = document.querySelector(".currency-value") // outras moedas
+    
     const dolarToday = 5.2
-    const euroToday = 7.8
+    const euroToday = 6.2
 
     if(currencySelect.value == "dolar"){
         currencyValueConverted.innerHTML = new Intl.NumberFormat("en-US", {
-            style: "currency",
-            cuurency: "USD"
-        }).format(inputCurrencyValue / dolarToday)
+        style: "currency",
+        currency: "USD"
+    }).format(inputCurrencyValue / dolarToday)
     }
 
     if(currencySelect.value == "euro"){
@@ -27,6 +27,8 @@ function convertCurrency(){
         style: "currency",
         currency: "BRL"
     }).format(inputCurrencyValue)
+
+    
 }
 
 function changeCurrency(){
