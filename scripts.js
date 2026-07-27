@@ -1,4 +1,4 @@
-const convertButton = document.querySelector('.convert-button')
+const convertButton = document.querySelector(".convert-button")
 const currencySelect = document.querySelector(".currency-select")
 
 function convertCurrency(){
@@ -7,7 +7,7 @@ function convertCurrency(){
     const currencyValueConverted = document.querySelector(".currency-value") // outras moedas
     
     const dolarToday = 5.2
-    const euroToday = 6.2
+    const euroToday = 7.8
 
     if(currencySelect.value == "dolar"){
         currencyValueConverted.innerHTML = new Intl.NumberFormat("en-US", {
@@ -27,8 +27,6 @@ function convertCurrency(){
         style: "currency",
         currency: "BRL"
     }).format(inputCurrencyValue)
-
-    
 }
 
 function changeCurrency(){
